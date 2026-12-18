@@ -119,7 +119,32 @@ details small{display:block;margin:10px 0}
 h4,dl{margin:8px 0}dt{font-weight:bold;margin-top:10px}dd{margin:0;color:var(--muted)}
 main[data-view=home] article:nth-child(3) img{max-height:360px;height:auto;align-self:center}
 @media print{main article.extra,details{display:none!important}}
-.phone{margin:0;position:relative;overflow:hidden;aspect-ratio:16/9;background:#111}.phone img:first-child{filter:blur(12px);opacity:.48;transform:scale(1.15);object-position:center}.phone img:last-child{position:absolute;inset:0;height:100%;object-fit:contain;object-position:center}.boss{position:relative;margin:0;aspect-ratio:16/9}.boss button{position:absolute;z-index:5;right:10px;bottom:10px;background:#080811db;color:white;border:1px solid #ffffff65;border-radius:8px;width:36px;height:36px;cursor:pointer;font:700 15px Arial}@media print{.boss{display:none}}</style></head>
+.phone{margin:0;position:relative;overflow:hidden;aspect-ratio:16/9;background:#111}.phone img:first-child{filter:blur(12px);opacity:.48;transform:scale(1.15);object-position:center}.phone img:last-child{position:absolute;inset:0;height:100%;object-fit:contain;object-position:center}.boss{position:relative;margin:0;aspect-ratio:16/9}.boss button{position:absolute;z-index:5;right:10px;bottom:10px;background:#080811db;color:white;border:1px solid #ffffff65;border-radius:8px;width:36px;height:36px;cursor:pointer;font:700 15px Arial}@media print{.boss{display:none}}
+#experience details,#experience .current{margin:0;border:0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--muted)}
+#experience .current{padding:0 0 16px}
+#experience summary{list-style:none;display:grid;grid-template-columns:1fr auto 24px;align-items:center;gap:15px;padding:16px 0;font:inherit;color:inherit;text-decoration:none}
+#experience summary::-webkit-details-marker{display:none}
+#experience summary:after{content:'+';color:var(--accent);font-size:24px;text-align:center}
+#experience details[open] summary:after{content:'\2212'}
+#experience strong,#experience .current b{display:block;font-size:17px;color:#fafafa}
+#experience summary:hover strong,#experience details[open] strong{color:var(--accent)}
+#experience .dates{font-size:14px}
+#experience ul{padding:0 24px 0 20px;margin:0 0 20px;line-height:1.6}
+#experience li+li{margin-top:8px}
+#experience li::marker{color:var(--accent)}
+@media(max-width:620px){
+#experience summary{grid-template-columns:1fr 28px;gap:4px 10px}
+#experience summary:after{grid-column:2;grid-row:1/3}
+#experience .dates{grid-column:1;font-size:13px}
+#experience ul{padding-right:0}
+}
+@media print{
+#experience details,#experience .current,#experience summary{display:block!important;font:9pt/1.45 Arial;color:#111;padding:0;border:0}
+#experience summary:after,#experience ul{display:none!important}
+#experience strong,#experience .current b{display:inline;color:#111!important;font-size:9pt;margin-right:6pt}
+#experience .dates{font-size:9pt;margin-left:8pt}
+}
+</style></head>
 <body>
 <header><nav aria-label="Primary"><a class="logo" href="#home">Allen</a><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/AllenHenryBautista">LinkedIn ↗</a></nav></header>
 <main data-view="home">
@@ -154,14 +179,17 @@ main[data-view=home] article:nth-child(3) img{max-height:360px;height:auto;align
 <p>I’m Allen Henry Bautista, a Unity developer and QA engineer in Batangas. I like working on the details that help players find their way, from a realm name that appears on entry to a minimap that tracks the world around them.</p>
 <p>My QA work goes from reproducing a player’s issue to checking the fix on a release build. I use logs and recordings to show the team what happened and how to reproduce it.</p>
 <p>I’m open to full-time and part-time remote work.</p>
+<section id="experience"><h2>Experience</h2><div class="current"><time>2026</time><b>The Passenger / Emberlight</b>Unity Developer · Game Development Support</div><details><summary><span><strong>Talofa Games</strong>QA Engineer &amp; Developer Support</span><span class="dates">Jun 2025 &ndash; Jun 2026</span></summary><ul><li>Owned end-to-end QA for gameplay systems, multiplayer features, UI and core mechanics throughout development.</li><li>Reproduced player reports, escalated critical issues and worked with developers to resolve gameplay and technical bugs.</li><li>Wrote bug reports with reproduction steps, logs and recordings so developers could trace failures.</li><li>Helped fix bugs, implement small features and adjust level pacing and player progression.</li><li>Led release preparation and validated builds across platforms before deployment.</li><li>Tested for regressions, usability issues and performance problems across devices and environments. Monitored stability and runtime performance throughout each release cycle.</li><li>Helped producers plan sprints, organize the backlog and coordinate priorities with programmers, designers and artists.</li></ul></details>
+<details><summary><span><strong>Build IT ATX LCC</strong>Unity Developer</span><span class="dates">Mar 2025 &ndash; May 2025</span></summary><ul><li>Built core overworld systems and reusable gameplay features.</li><li>Designed custom shaders to improve visual quality and rendering performance.</li><li>Ran end-to-end tests, documented bugs and fixed issues.</li><li>Balanced mechanics to improve gameplay flow and profiled systems to identify and resolve performance bottlenecks.</li><li>Coordinated priorities and shared progress in daily standups and team meetings.</li></ul></details>
+<details><summary><span><strong>DrengrTech Solutions</strong>General Developer &middot; Freelance</span><span class="dates">Nov 2024 &ndash; Mar 2025</span></summary><ul><li>Defined sprint tasks and coordinated deliverables with developers, technical artists and UI artists. Reviewed progress in weekly project meetings.</li><li>Designed and implemented level layouts and gameplay elements, then refined existing levels.</li><li>Created and customized shader presets for overworld environments.</li><li>Wrote and optimized core gameplay scripts and refactored existing systems to make them easier to extend and reuse.</li><li>Worked with technical and UI artists to integrate assets into the game.</li></ul></details>
+<details><summary><span><strong>Nextworld XR</strong>Game Programmer</span><span class="dates">Jul 2024 &ndash; Oct 2024</span></summary><ul><li>Fixed visual and state machine bugs across VR experiences.</li><li>Ran smoke tests using VR headsets and in-editor tools.</li><li>Developed new features, improved existing ones and implemented and polished overworld mechanics.</li><li>Coordinated integration with external studios and worked with senior developers and the project manager to maintain and optimize VR experiences.</li><li>Shared progress and aligned priorities with the team in midday meetings.</li></ul></details>
+<details><summary><span><strong>Mega Cat Studios</strong>Game Developer</span><span class="dates">May 2021 &ndash; May 2024</span></summary><ul><li>Scripted cinematics, combat encounters, quest progression, points of interest and core game systems.</li><li>Worked with senior developers to build and maintain tools for creating gameplay scenarios.</li><li>Designed levels and created area visual effects.</li><li>Coordinated with partner teams to keep scenarios consistent across the game.</li><li>Tuned content for accessibility and used feedback from UX tests to improve and extend existing systems.</li><li>Developed gameplay ideas for different stages of player progression.</li></ul></details>
+</section>
 <section id="skills"><h2>Skills</h2>
 <p><b>Game development</b>Unity 6, C#, uGUI, gameplay and level scripting</p>
 <p><b>Quality assurance</b>Bug reproduction, regression testing, release validation</p>
 <p><b>Production</b>Git, profiling, debugging, sprint planning</p></section>
-<section id="experience"><h2>Selected experience</h2>
-<p><time>2026</time><b>The Passenger / Emberlight</b>Unity Developer · Game Development Support</p>
-<p><time>2025–2026</time><b>Talofa Games</b>QA Engineer · Developer Support</p>
-<p><time>2021–2024</time><b>Mega Cat Studios</b>Game Developer</p></section>
+
 <section><h2>Highlights</h2><div class="pairs"><div class="panel"><h3>🎮 Gameplay systems</h3><p>Scripted quests, NPC interactions and combat encounters at Mega Cat Studios.</p></div><div class="panel"><h3>🎯 Team leadership</h3><p>Led four developers on WrestleQuest’s minimap systems.</p></div><div class="panel"><h3>🛠 UI &amp; VFX</h3><p>Worked on boss entrances, VFX and gameplay UI for Endless Descent.</p></div><div class="panel"><h3>🔎 Release QA</h3><p>Validated fixes and release builds across devices at Talofa Games.</p></div></div></section>
 </section>
 <section id="contact" class="narrow"><small>Contact</small><h2>Get in Touch</h2><p>Have a project or role in mind? I’m open to remote Unity development and QA work.</p>
